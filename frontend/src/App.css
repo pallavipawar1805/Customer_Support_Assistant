@@ -17,8 +17,8 @@ body {
 }
 
 .chat-container {
-  width: 800px;
-  height: 85vh;
+  width: 1000px;
+  height: 90vh;
   background: white;
   border-radius: 12px;
   display: flex;
